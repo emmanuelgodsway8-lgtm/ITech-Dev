@@ -1,0 +1,49 @@
+*{
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: san-serif;
+    background-color: rgb(27, 28, 28);
+}
+
+#nav-bar{
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 15px 20px;
+  color: #ffff;
+  background-color: rgb(64, 63, 63);
+
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    position: relative;
+}
+
+.nav-links li{
+   margin-left: 20px;
+}
+
+.nav-links a{
+   text-decoration: none;
+   color: black;
+   font-size: 1em;
+   transition: color 0.5 ease;
+}
+
+.nav-links button{
+     width: 70px;
+    height: 30px;
+    color: rgb(7, 3, 254);
+    background-color: rgb(255, 255, 255);
+    border: 1px solid blue;
+    border-radius: 5px;
+    font-weight: bolder;
+    font-display: optional;
+    position: relative;
+    bottom: 5px;
+}
